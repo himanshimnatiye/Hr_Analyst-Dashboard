@@ -64,8 +64,7 @@ The project transforms raw HR data into meaningful insights through interactive 
 
 Developed an interactive HR Analytics Dashboard to explore employee retention, attrition, and workforce patterns, demonstrating the practical application of Power BI in HR data analysis.
 
-## 👩‍💻 Author
+## Author
 
 **Himanshi Natiye**
 
-Aspiring Data Analyst | Excel | Power BI | SQL | Python
