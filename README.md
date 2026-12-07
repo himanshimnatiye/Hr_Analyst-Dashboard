@@ -10,7 +10,17 @@ The project transforms raw HR data into meaningful insights through interactive 
 
 ### HR Analytics Dashboard
 
-![HR Analytics Dashboard](./dashboard/HR_Dashboard.png)
+### Page 1
+![Dashboard 1](./dashboard/01.png)
+
+### Page 2
+![Dashboard 4](./dashboard/04.png)
+
+### Page 3
+![Dashboard 2](./dashboard/02.png)
+
+### Page 4
+![Dashboard 3](./dashboard/03.png)
 
 ## Project Objectives
 
