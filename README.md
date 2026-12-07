@@ -1,18 +1,18 @@
-# 📊 HR Analytics Dashboard | Power BI
+# HR Analytics Dashboard | Power BI
 
-## 📌 Project Overview
+## Project Overview
 
 An interactive HR Analytics Dashboard developed using Microsoft Power BI to analyze employee data, workforce distribution, employee retention, and attrition patterns.
 
 The project transforms raw HR data into meaningful insights through interactive visualizations and key performance indicators.
 
-## 🖼️ Dashboard Preview
+## Dashboard Preview
 
 ### HR Analytics Dashboard
 
-![HR Analytics Dashboard](images/HR_Dashboard.png)
+![HR Analytics Dashboard](./dashboard/HR_Dashboard.png)
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Analyze employee retention and attrition.
 - Understand department-wise employee distribution.
@@ -20,14 +20,14 @@ The project transforms raw HR data into meaningful insights through interactive 
 - Identify workforce trends and patterns.
 - Present HR metrics through interactive visualizations.
 
-## 📈 Key Performance Indicators
+## Key Performance Indicators
 
 - Retained Employees: 1,242
 - Average Employee Tenure
 - Employee Attrition
 - Total Employee Count
 
-## 📊 Key Insights & Analysis
+## Key Insights & Analysis
 
 - Employee Retention Analysis
 - Department-wise Workforce Distribution
@@ -35,7 +35,7 @@ The project transforms raw HR data into meaningful insights through interactive 
 - Average Employee Tenure
 - Workforce Pattern Analysis
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 - Microsoft Power BI
 - Power Query
@@ -43,7 +43,7 @@ The project transforms raw HR data into meaningful insights through interactive 
 - Data Modeling
 - Data Visualization
 
-## ⚙️ Features
+## Features
 
 - Interactive slicers
 - Dynamic KPI cards
@@ -51,7 +51,7 @@ The project transforms raw HR data into meaningful insights through interactive 
 - Employee retention and attrition analysis
 - Reset filters functionality
 
-## 💡 Skills Demonstrated
+## Skills Demonstrated
 
 - Data Cleaning and Transformation
 - Data Modeling
@@ -60,7 +60,7 @@ The project transforms raw HR data into meaningful insights through interactive 
 - Data Visualization
 - Dashboard Development
 
-## 🎯 Project Outcome
+## Project Outcome
 
 Developed an interactive HR Analytics Dashboard to explore employee retention, attrition, and workforce patterns, demonstrating the practical application of Power BI in HR data analysis.
 
